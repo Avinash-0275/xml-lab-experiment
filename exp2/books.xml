@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!DOCTYPE books SYSTEM "books.dtd">
+<books>
+  <book>
+    <title>XML Basics</title>
+    <author>John</author>
+    <isbn>12345</isbn>
+    <publisher>ABC</publisher>
+    <edition>2</edition>
+    <price>350</price>
+  </book>
+</books>
